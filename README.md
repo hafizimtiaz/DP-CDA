@@ -213,28 +213,18 @@ By default, data will be downloaded into a local `./data` directory when the not
 If you use this code or build on this implementation, please cite the DP-CDA paper:
 
 ```bibtex
-@article{saha2026dpcda,
-  title   = {DP-CDA: An Algorithm for Enhanced Privacy Preservation in Dataset Synthesis Through Randomized Mixing},
-  author  = {Saha, Utsab and Tonoy, Tanvir Muntakim and Imtiaz, Hafiz},
-  journal = {Security and Privacy},
-  year    = {2026},
-  note    = {arXiv:2411.16121}
+@article{saha2026dp,
+  title={DP-CDA: An Algorithm for Enhanced Privacy Preservation in Dataset Synthesis Through Randomized Mixing},
+  author={Saha, Utsab and Tonoy, Tanvir Muntakim and Imtiaz, Hafiz},
+  journal={Security and Privacy},
+  volume={9},
+  number={2},
+  pages={e70207},
+  year={2026},
+  publisher={Wiley Online Library}
 }
 ```
 
 ---
 
-## Research Context
-
-DP-CDA is designed for privacy-preserving data publishing. Instead of directly releasing or training on private data, the method releases a synthetic dataset generated through randomized mixing and noise addition. The released dataset can then be used for conventional machine learning training while maintaining formal privacy motivation.
-
-The image-dataset experiments in this repository are useful for studying:
-
-- privacy-utility trade-offs,
-- effect of the order of mixture $l$,
-- impact of Gaussian noise on synthetic image quality,
-- model performance when trained on synthetic data,
-- scalability of mixing-based data publishing methods.
-
----
 
